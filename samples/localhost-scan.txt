@@ -1,0 +1,27 @@
+Port Guard Scan — 127.0.0.1
+Scanned 20 port(s) in 1.0s (0 open, 20 closed, 0 filtered)
+
+PORT    SERVICE   STATE     BANNER
+21      ftp       closed
+22      ssh       closed
+23      telnet    closed
+25      smtp      closed
+53      dns       closed
+80      http      closed
+110     pop3      closed
+143     imap      closed
+443     https     closed
+445     smb       closed
+993     imaps     closed
+995     pop3s     closed
+1723    pptp      closed
+3306    mysql     closed
+3389    rdp       closed
+5432    postgres  closed
+5900    vnc       closed
+6379    redis     closed
+8080    http-alt  closed
+8443    https-alt closed
+
+Findings:
+  - No open ports found in the scanned set. Good.

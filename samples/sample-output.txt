@@ -1,0 +1,15 @@
+Port Guard Scan — demo.example
+Scanned 6 port(s) in 0.0s (4 open, 1 closed, 1 filtered)
+
+PORT    SERVICE   STATE     BANNER
+22      ssh       open      SSH-2.0-OpenSSH_9.6
+80      http      open
+443     https     open
+3306    mysql     open
+3389    rdp       closed
+6379    redis     filtered
+
+Findings:
+  - Port 3306 (mysql) is OPEN — sensitive service; make sure it is firewalled and not exposed to the internet.
+
+(Sample output — no network traffic was sent.)
